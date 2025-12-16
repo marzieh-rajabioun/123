@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: rgba(177, 216, 198, 0.774);
+      }
+      .line {
+        margin-top: 200px;
+        width: 100%;
+        height: 4.8px;
+        display: inline-block;
+        position: relative;
+        background: rgba(255, 255, 255, 0.15);
+        overflow: hidden;
+      }
+      .line::after {
+        content: "";
+        width: 192px;
+        height: 4.8px;
+        background: #2f6238;
+        position: absolute;
+        top: 0;
+        left: 0;
+        box-sizing: border-box;
+        animation: animloader 2s linear infinite;
+      }
+
+      @keyframes animloader {
+        0% {
+          left: 0;
+          transform: translateX(-100%);
+        }
+        100% {
+          left: 100%;
+          transform: translateX(0%);
+        }
+      }
+
+      @keyframes moveDiv {
+        0% {
+          top: 0;
+          left: 0;
+          transform: rotate(180deg);
+        }
+        25% {
+          top: 0;
+          left: 200px;
+          transform: rotate(0deg);
+        }
+        50% {
+          top: 200px;
+          left: 200px;
+          transform: rotate(360deg);
+        }
+        75% {
+          top: 200px;
+          left: 0;
+        }
+        100% {
+          top: 0;
+          left: 0;
+        }
+      }
+      div {
+        border: rgb(70, 64, 149) solid 2px;
+        border-radius: 50%;
+        width: 120px;
+        height: 120px;
+        position: relative;
+        animation-name: moveDiv;
+        animation-duration: 4s;
+        animation-iteration-count: infinite;
+        margin-left: 600px;
+        margin-top: 100px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center">animation css</h1>
+    <div>
+      <h2>
+        <br />
+        animation
+      </h2>
+    </div>
+    <span class="line"></span>
+  </body>
+</html>
